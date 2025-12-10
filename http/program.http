@@ -1,0 +1,18 @@
+###
+POST http://localhost:8080/api/programs
+Content-Type: application/json
+
+{
+    "code":2,
+    "name":"Ingenieria Mecanica",
+    "faculty":{
+        "code":2,
+        "name":"Mecanica",
+        "adress":"cra 1 # 2 - 05"
+    },
+    "type":"PROFESIONAL",
+    "active": true
+}
+
+###
+GET http://localhost:8080/api/programs/faculty/1

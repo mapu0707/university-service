@@ -17,7 +17,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 
 @RestController
 @RequestMapping("/api/faculties")
-public class FacultyController {
+public class FacultyController {//RESTful
 
     private final FacultyService service;
 

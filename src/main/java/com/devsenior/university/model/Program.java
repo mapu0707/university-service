@@ -5,16 +5,18 @@ public class Program {
     private Faculty faculty;
     private Long code;
     private ProgramType type;
+    private Boolean active;
 
     
     public Program() {
     }
 
-    public Program(String name, Faculty faculty, Long code, ProgramType type) {
+    public Program(String name, Faculty faculty, Long code, ProgramType type, Boolean active) {
         this.name = name;
         this.faculty = faculty;
         this.code = code;
         this.type = type;
+        this.active = active;
     }
 
     public String getName() {
@@ -47,6 +49,14 @@ public class Program {
 
     public void setType(ProgramType type) {
         this.type = type;
+    }
+
+    public Boolean getActive() {
+        return active;
+    }
+
+    public void setActive(Boolean active) {
+        this.active = active;
     }
 
     
