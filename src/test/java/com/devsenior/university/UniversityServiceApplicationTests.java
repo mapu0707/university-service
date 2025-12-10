@@ -1,4 +1,4 @@
-package com.devsenior.university_service;
+package com.devsenior.university;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

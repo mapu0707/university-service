@@ -1,9 +1,10 @@
 package com.devsenior.university.model;
 
 public class Faculty {
+    
+    private Long code;
     private String name;
     private String adress;
-    private Long code;
     
     public Faculty() {
     }
